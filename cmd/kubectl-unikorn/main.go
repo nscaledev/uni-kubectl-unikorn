@@ -23,6 +23,7 @@ import (
 	"github.com/spf13/cobra"
 
 	"github.com/unikorn-cloud/kubectl-unikorn/pkg/create"
+	"github.com/unikorn-cloud/kubectl-unikorn/pkg/delete"
 	"github.com/unikorn-cloud/kubectl-unikorn/pkg/describe"
 	"github.com/unikorn-cloud/kubectl-unikorn/pkg/factory"
 	"github.com/unikorn-cloud/kubectl-unikorn/pkg/get"
@@ -44,6 +45,7 @@ func main() {
 
 	cmd.AddCommand(
 		create.Command(factory),
+		delete.Command(factory),
 		describe.Command(factory),
 		get.Command(factory),
 	)
